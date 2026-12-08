@@ -86,7 +86,7 @@ Without the cache, Tier B packages build from source (deterministic, but takes a
 
 ## Available Packages
 
-**14,683 packages** — see [`registry/registry.json`](./registry/registry.json) for the full list.
+**14,746 packages** — see [`registry/registry.json`](./registry/registry.json) for the full list.
 
 ### Tiers
 
@@ -284,10 +284,10 @@ Key optimizations:
 
 | Metric | Count |
 | -------- | ------- |
-| Total packages | 14,683 |
-| Tier A (zero deps, direct unpack) | 9,825 |
-| Tier B (has npm deps) | 4,858 |
-| With lockfile (`buildNpmPackage`, cached) | 4,675 |
+| Total packages | 14,746 |
+| Tier A (zero deps, direct unpack) | 9,866 |
+| Tier B (has npm deps) | 4,880 |
+| With lockfile (`buildNpmPackage`, cached) | 4,697 |
 | Fallback (`stdenv.mkDerivation`, needs network) | 183 |
 | Tier B with `npmDepsHash` computed | 1,867 |
 
